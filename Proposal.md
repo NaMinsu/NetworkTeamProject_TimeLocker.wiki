@@ -8,13 +8,3 @@ point to money so that he can get some advantage about using this service.
 
 Required technology for implementation will be JAVA Socket Programming, JAVA Multithread, JAVA GUI and JAVA Database(JDBC).
 
-Time line
-1 week : making a algorithms about the system.
-         making a list what to insert in each systems in detail.
-2 week : start coding and catch errors for each system and meet team 
-         members to check the system is going well.
-3 week : make sure the coding is done as planned, and fix the missing 
-         parts.
-4 week : Combine each system into one program and check the errors.
-5 week : Final checking about program and making final PPT.
-6 week : Making final PPT and prepare presentation
