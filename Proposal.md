@@ -25,22 +25,10 @@ Required technology for implementation will be JAVA Socket Programming, JAVA Mul
 Main role
 ***
 
-* Na Min Su 
-- JAVA Server Database
- Finishing Project
- Presentation
+* Na Min Su - JAVA Server Database, Finishing Project, Presentation
 
-* Park Seo Yeon
-- JAVA Client
- JAVA GUI
- PPT
+* Park Seo Yeon - JAVA Client, JAVA GUI, PPT
 
-* Jeon sung wook
--JAVA Client
- JAVA GUI
- PPT
+* Jeon sung wook - JAVA Client, JAVA GUI, PPT
 
-* Hong Kyo Yeon
--JAVA Server Database
- JAVA GUI
- Report
+* Hong Kyo Yeon - JAVA Server Database, JAVA GUI, Report
