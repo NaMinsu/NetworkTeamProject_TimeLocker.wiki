@@ -8,6 +8,8 @@ For example)
 * c1point -> c is exchange action, 1 is number of attribute, point is attribute.
 ...
 
+
+
 Improvement plan
 ***
 1. Passing checks from the checkbox to the server.
