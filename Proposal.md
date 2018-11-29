@@ -29,6 +29,6 @@ Main role
 
 * Park Seo Yeon - JAVA Client, JAVA GUI, PPT
 
-* Jeon Sung Wook - JAVA Client, JAVA GUI, PPT
+* Jeon Sung Wook - JAVA Server Database, JAVA GUI, PPT
 
-* Hong Kyo Yeon - JAVA Server Database, JAVA GUI, Report
+* Hong Kyo Yeon - JAVA Client, JAVA GUI, Report
