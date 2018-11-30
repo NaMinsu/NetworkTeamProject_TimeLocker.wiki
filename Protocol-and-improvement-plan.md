@@ -4,9 +4,9 @@ Alphabet lowercase / number / attribute / | / attribute / ...
 
 For example)
 * a2ID|PASSWORD -> a is login action, 2 is number of attribute, ID and PASSWORD is attribute, | is divide quotation.
-* b5USER_ID|do|si|gu|dong -> b is searching action, 5 is number of attribute, USER_ID do si gu dong are attributes, | is divide quotation.
-* c3PCR_ID|USER_ID|point -> c is exchange action, 3 is number of attribute, PCR_ID USER_ID point is attribute. | is divide quotation.
-* d3PCR_ID|USER_ID|time -> d is exchange action, 3 is number of attribute, PCR_ID USER_ID time is attribute. | is divide quotation.
+* b5USER_ID|do|si|gu|dong -> b is searching action, 5 is number of attribute, USER_ID, do, si, gu, dong are attributes, | is divide quotation.
+* c3USER_ID|PCR_ID|point -> c is exchange action, 3 is number of attribute, USER_ID, PCR_ID, point is attribute. | is divide quotation.
+* d3USER_ID|PCR_ID|time -> d is exchange action, 3 is number of attribute, USER_ID, PCR_ID, time is attribute. | is divide quotation.
 ...
 
 
