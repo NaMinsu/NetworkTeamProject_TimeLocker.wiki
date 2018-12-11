@@ -27,8 +27,8 @@ Main role
 
 * Na Min Su - JAVA Server Database, Finishing Project, Presentation
 
-* Park Seo Yeon - JAVA Client, JAVA GUI, PPT
+* Park Seo Yeon - JAVA Client, JAVA GUI, PPT 
 
-* Jeon Sung Wook - JAVA Server Database, JAVA GUI, PPT
+* Jeon Sung Wook - JAVA Server Database, JAVA GUI ,upload to wiki
 
 * Hong Kyo Yeon - JAVA Client, JAVA GUI, Report
