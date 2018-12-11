@@ -8,4 +8,4 @@ Time table
          parts.
 * 4 week : Combine each system into one program and check the errors.
 * 5 week : Final checking about program and making final PPT.
-* 6 week : Making final PPT and prepare presentation
+* 6 week : Making final PPT and prepare presentation.
